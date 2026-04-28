@@ -1,0 +1,17 @@
+node_modules
+.env
+dist
+.vite
+.DS_Store
+
+backend/node_modules
+backend/.env
+
+uploads
+*.log
+
+*.key
+*.crt
+*.csr
+
+coverage
